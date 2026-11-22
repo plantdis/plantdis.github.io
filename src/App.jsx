@@ -548,6 +548,19 @@ const Footer = () => {
   return (
     <footer className="bg-white py-8 border-t border-gray-200">
       <div className="container-custom text-center">
+        <section
+          id="research-disclaimer"
+          aria-labelledby="research-disclaimer-title"
+          className="mx-4 mb-8 rounded-xl border border-gray-200 p-6 text-left sm:mx-0"
+          style={{ backgroundColor: 'var(--color-background)' }}
+        >
+          <h2 id="research-disclaimer-title" className="mb-2 text-lg font-semibold" style={{ color: 'var(--color-primary-dark)' }}>
+            Important
+          </h2>
+          <p className="text-base leading-relaxed text-gray-700">
+            PlantDis is a research project. Its predictions are not a substitute for diagnosis by a plant pathologist or agronomist. Do not use the output alone to make treatment, chemical application, quarantine, or biosecurity decisions.
+          </p>
+        </section>
         <div className="flex items-center justify-center mb-4">
           <img src="/plantdis_logo_white.jpeg" alt="PlantDis" className="w-10 h-10 mr-2" />
           <span className="text-xl font-bold" style={{ color: 'var(--color-primary-dark)' }}>PlantDis</span>
