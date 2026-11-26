@@ -558,7 +558,10 @@ const Footer = () => {
             Important
           </h2>
           <p className="text-base leading-relaxed text-gray-700">
-            PlantDis is a research project. Its predictions are not a substitute for diagnosis by a plant pathologist or agronomist. Do not use the output alone to make treatment, chemical application, quarantine, or biosecurity decisions.
+            PlantDis is a research and teaching project. Its predictions are not a substitute for diagnosis by a plant pathologist or agronomist. Do not use the output alone to make treatment, chemical application, quarantine, or biosecurity decisions.
+          </p>
+          <p className="text-base leading-relaxed text-gray-700 mt-3">
+            To the extent permitted by law, the Australian Plant Phenomics Network (APPN), participating institutions, project team members, developers, and contributors shall not be held liable for any loss, damage, or adverse consequences arising from the use of, or reliance on, this software or its outputs.
           </p>
         </section>
         <div className="flex items-center justify-center mb-4">
